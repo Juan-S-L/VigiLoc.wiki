@@ -73,3 +73,12 @@ Flutter es un framework de desarrollo de interfaces de usuario multiplataforma, 
 ## Descripción de la Base de Datos seleccionada
 **Firebase Cloud Firestore:**
 Firebase Cloud Firestore es una base de datos NoSQL en la nube, ideal para aplicaciones móviles por su escalabilidad y facilidad de integración con Flutter. Permite el almacenamiento y sincronización de datos en tiempo real, lo cual es fundamental para actualizar el mapa de incidentes y enviar notificaciones de forma inmediata a los usuarios. Además, ofrece mecanismos de seguridad y reglas de acceso que ayudan a proteger la información sensible de los reportes.
+
+***
+
+# Mockups de VigiLoc
+Estos mockups corresponden a la primera versión del diseño visual de la aplicación móvil VigiLoc. Su objetivo es ilustrar de manera inicial la disposición de los elementos y el flujo de navegación. Es importante aclarar que este diseño no es definitivo y será ajustado a medida que avance el desarrollo del proyecto y se identifiquen mejoras en la experiencia de usuario.
+
+Puedes consultar la primera versión de los mockups en el siguiente enlace:
+
+[📄 Ver mockups (PDF)](https://github.com/Juan-S-L/VigiLoc/blob/main/Mockups%20-%20VigiLoc.pdf)
